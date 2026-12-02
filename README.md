@@ -1,59 +1,63 @@
 # Dare Timileyin
 
-**Backend & AI Engineer** · Go, TypeScript, Python, Distributed Systems & Edge Computing
+**Backend & AI Infrastructure Engineer** · Go, Python, TypeScript · Distributed Systems, AI Agents & Edge Computing
 
-I build backend systems, AI agents, and device infrastructure for fintech, Web3, and connected hardware.
+I build the infrastructure AI agents run on: model routing, tool execution, and the link between software and physical devices.
 
-Currently building [Nexalware](https://www.nexalware.com/), an AIoT infrastructure platform that connects software and AI agents with physical devices.
+Currently building **[Nexalware AgentOS](https://github.com/nexalware/agentos)**, an open-source operating system for AI agents, and **[Nexalware](https://nexalware.com/)**, a platform that lets software and AI agents control physical devices.
 
-## Technologies
+## Nexalware AgentOS
 
-`Go` `TypeScript` `Python` `gRPC` `Fastify` `FastAPI` `PostgreSQL` `MongoDB` `Redis` `Docker` `MQTT` `MCP` `C++`
+Build AI agents in a few lines of code, with any model, on your own machine. Open source under Apache 2.0, in active development.
 
-## Nexalware Open Source
+- **A Go engine built like a kernel:** features are modules, and extensions are drivers: separate programs in any language that the engine starts, health-checks and restarts, so a crashing extension never takes the engine down
+- **Model routing:** OpenAI, Anthropic, Groq, Ollama and any OpenAI-compatible server, with quality tiers, automatic fallback, circuit breakers, rate-limit pauses, streaming and voice
+- **A public gRPC protocol with guarantees:** breaking changes fail CI, and a conformance suite proves every SDK behaves the same
+- **Secure by default:** keys stay in the environment, drivers receive only the secrets they list, and nothing downloads unless you ask
+- **Embeddable:** run the engine inside any Go program, or as a local service behind the Python SDK
+- **Designed in the open:** each major decision is written up as a design record, from the kernel and drivers to agents, tools and durable workflows
 
-Public SDKs and tools for building on Nexalware. All MIT licensed, contributions welcome.
+`Go` `gRPC` `Protocol Buffers` `Python` · **Today:** engine, driver kit and Python SDK · **Next:** agents with tools and memory, durable workflows, TypeScript and Go SDKs
+
+## Nexalware
+
+Offline-first AIoT platform that lets software and AI agents securely control and coordinate physical devices.
+
+- **Platform:** microservices for authentication, devices, scheduling, rule engine, notifications, webhooks and admin, connected over MQTT, gRPC and PostgreSQL
+- **AI agents:** MCP servers in TypeScript and Python, so AI agents can discover devices and act on real hardware
+- **Edge:** ESP32 devices with per-device MQTT authentication that keep working when the network drops
 
 | Project | Description | Package |
 | --- | --- | --- |
 | [nexalware-node](https://github.com/nexalware/nexalware-node) | TypeScript SDK for the Nexalware API | [@nexalware/sdk](https://www.npmjs.com/package/@nexalware/sdk) |
 | [nexalware-python](https://github.com/nexalware/nexalware-python) | Python SDK for the Nexalware API | PyPI |
-| [nexalware-mcp-node](https://github.com/nexalware/nexalware-mcp-node) | MCP server that lets AI agents control devices through Nexalware | [@nexalware/mcp](https://www.npmjs.com/package/@nexalware/mcp) |
+| [nexalware-mcp-node](https://github.com/nexalware/nexalware-mcp-node) | MCP server that lets AI agents control devices | [@nexalware/mcp](https://www.npmjs.com/package/@nexalware/mcp) |
 | [nexalware-mcp-python](https://github.com/nexalware/nexalware-mcp-python) | Python MCP server for Nexalware | PyPI |
 | [docs](https://github.com/nexalware/docs) | Developer documentation and API reference | |
 
-## Projects
+## Other projects
 
-**[Nexalware](https://github.com/nexalware)**\
-Offline-first AIoT infrastructure platform that lets software and AI agents securely control and coordinate physical devices.
+**[Distributed Device Control System](https://github.com/Darrey1/distributed-device-control-system/)**: Go and gRPC service for device registration, telemetry, acknowledged command dispatch and state synchronisation across gateways.
 
-- **Platform:** microservices for authentication, devices, scheduling, rule engine, notifications, webhooks, and admin, connected over MQTT, gRPC, and PostgreSQL
-- **Languages:** Go and gRPC for device control, TypeScript (Fastify) for the API services, Python for the rule engine and AI logic, plus SDKs in TypeScript and Python
-- **AI agents:** MCP servers in TypeScript and Python, so AI agents can discover devices and act on real hardware
-- **Edge:** ESP32 devices with per-device MQTT authentication that keep working when the network drops
+**[Nexalware Smart Socket](https://github.com/Darrey1/IOT-BASED-SMART-SOCKET-FOR-REMOTE-APPLIANCE-MANAGEMENT)**: ESP32 smart socket with per-device MQTT authentication. Schedules run on the device against an onboard clock, so it keeps working with no network.
 
-**[Distributed Device Control System](https://github.com/Darrey1/distributed-device-control-system/)**
-Go and gRPC service for device registration, telemetry, command dispatch with acknowledgement, and state synchronization across gateways.
+**[Remote MCP Server](REPO_URL)**: MCP server exposing live market data as tools for AI clients, with session lifecycle, tool discovery and streaming responses.
 
-**[Nexalware Smart Socket](https://github.com/Darrey1/IOT-BASED-SMART-SOCKET-FOR-REMOTE-APPLIANCE-MANAGEMENT)**
-ESP32 smart socket with per-device MQTT authentication. Schedules are stored on the device and run against an onboard RTC, so it keeps working with no network.
+**[Smart Water Pump Controller](https://github.com/Darrey1/IOT-BASED-SMART-W-ATER-PUMP-CONTROLLER)**: Arduino tank controller with automatic pump switching and two-way SMS control over GSM.
 
-**[Remote MCP Server](REPO_URL)**
-MCP server exposing live market data as callable tools for AI clients. Session lifecycle, tool discovery, streaming responses.
+## Technologies
 
-**[Smart Water Pump Controller](https://github.com/Darrey1/IOT-BASED-SMART-W-ATER-PUMP-CONTROLLER)**
-Arduino tank controller with automatic pump switching and two-way SMS control over GSM.
-
+`Go` `Python` `TypeScript` `gRPC` `Protocol Buffers` `Fastify` `FastAPI` `PostgreSQL` `MongoDB` `Redis` `Docker` `MQTT` `MCP` `C++`
 
 ## Background
 
-- ~5 years building production backends across crypto payments, P2P trading, real estate AI, Web3, and IoT device infrastructure
-- Founder of [Nexalware](https://www.nexalware.com/), an offline-first AIoT infrastructure platform that lets software and AI agents control and coordinate physical devices, even when connectivity drops
+- About 5 years building production backends across crypto payments, P2P trading, real estate AI, Web3 and IoT device infrastructure
+- Founder of Nexalware
 - Top Rated on Upwork with a 100% Job Success Score
 - B.Eng. Telecommunications Engineering, Federal University of Technology, Minna
 
-Open to collaborating on device infrastructure, edge AI, and developer tools.
+Open to roles and collaborations in AI infrastructure, distributed systems and developer tools.
 
 ---
 
-[Website](https://www.nexalware.com/) · [GitHub Org](https://github.com/nexalware) · [LinkedIn](https://www.linkedin.com/in/dare-timileyin-b2099a241/) · [X](https://x.com/daretimileyin42) · daretimileyin1@gmail.com
+[AgentOS](https://github.com/nexalware/agentos) · [Website](https://nexalware.com/) · [GitHub Org](https://github.com/nexalware) · [LinkedIn](https://www.linkedin.com/in/dare-timileyin-b2099a241/) · [X](https://x.com/daretimileyin42) · daretimileyin1@gmail.com
