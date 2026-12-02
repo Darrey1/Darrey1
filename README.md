@@ -17,7 +17,7 @@ Build AI agents in a few lines of code, with any model, on your own machine. Ope
 - **Embeddable:** run the engine inside any Go program, or as a local service behind the Python SDK
 - **Designed in the open:** each major decision is written up as a design record, from the kernel and drivers to agents, tools and durable workflows
 
-`Go` `gRPC` `Protocol Buffers` `Python` · **Today:** engine, driver kit and Python SDK · **Next:** agents with tools and memory, durable workflows, TypeScript and Go SDKs
+`Go` `gRPC` `Protocol Buffers` `Python` `Typescript`· 
 
 ## Nexalware
 
